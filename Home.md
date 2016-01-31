@@ -6,3 +6,6 @@ embedded test
 ![love](http://img.pink/images/2015/03/15/niconiconi.jpg)
 Ya 我可以編輯了XD
 ####
+
+
+![魔髮少女](http://i2.17173.itc.cn/2015/acg/2015/11/12/db1112yj05aaa.jpg)
